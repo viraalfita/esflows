@@ -1,0 +1,20 @@
+{
+  "name": "@esflows/worker",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@esflows/ai-adapters": "*",
+    "@esflows/db": "*",
+    "@esflows/queue": "*",
+    "@esflows/types": "*"
+  },
+  "devDependencies": {
+    "typescript": "*",
+    "@types/bun": "*"
+  }
+}

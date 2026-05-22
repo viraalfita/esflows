@@ -1,0 +1,20 @@
+node_modules/
+.turbo/
+.next/
+dist/
+out/
+
+.env
+.env.local
+.env.*.local
+
+*.log
+.DS_Store
+
+# local data
+esflows.db
+esflows.db-journal
+storage/
+
+# typescript build artifacts
+*.tsbuildinfo
